@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Pragyan Adhikari</title>
+    <meta name="description" content="Featured software projects by Pragyan Adhikari." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+
+    <header class="site-header">
+        <a class="logo" href="home.html">PA</a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">Menu</button>
+        <nav class="top-nav" data-open="false">
+            <a href="home.html">Home</a>
+            <a href="journey.html">Journey</a>
+            <a class="active" href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <a class="btn resume-btn" href="files/PragyanEuropassCV.pdf" download>Download CV</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle color theme"
+                aria-pressed="false">Dark</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="panel reveal">
+            <div class="section-head">
+                <p class="eyebrow">Selected Work</p>
+                <h1>Projects with practical outcomes</h1>
+            </div>
+            <div class="project-filters" role="tablist" aria-label="Project categories">
+                <button class="filter-tab active" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter-tab" data-filter="ai" aria-pressed="false">AI</button>
+                <button class="filter-tab" data-filter="mobile" aria-pressed="false">Mobile</button>
+                <button class="filter-tab" data-filter="web" aria-pressed="false">Web</button>
+            </div>
+            <div class="project-grid">
+                <article class="project-card" data-category="mobile ai">
+                    <img src="files/photos/stock.jpg" alt="Major project UI app" />
+                    <div>
+                        <h3>Major Project</h3>
+                        <p>Flutter-based stock prediction app with user authentication and portfolio management
+                            features.</p>
+                        <a href="https://github.com/Pragyanadhikari/Major-Project-UI" target="_blank"
+                            rel="noreferrer">View Source</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai web">
+                    <img src="files/photos/fruit_freshness.jpeg" alt="Fruit freshness detection" />
+                    <div>
+                        <h3>Minor Project</h3>
+                        <p>Web application that analyzes fruit and vegetable freshness from uploaded images.</p>
+                        <a href="https://github.com/Pragyanadhikari/minorUi" target="_blank" rel="noreferrer">View
+                            Source</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <img src="files/photos/tft.png" alt="Stock prediction with TFT" />
+                    <div>
+                        <h3>Stock Prediction TFT</h3>
+                        <p>Temporal Fusion Transformer model experiments for forecasting stock market values.</p>
+                        <a href="https://github.com/Pragyanadhikari/Stock-Prediction-TFT" target="_blank"
+                            rel="noreferrer">View Source</a>
+                    </div>
+                </article>
+
+
+
+                <article class="project-card" data-category="mobile">
+                    <img src="files/photos/bmi.png" alt="BMI app" />
+                    <div>
+                        <h3>BMI-APP</h3>
+                        <p>Flutter mobile app for BMI calculation with category-based guidance and feedback.</p>
+                        <a href="https://github.com/Pragyanadhikari/BMI-APP" target="_blank" rel="noreferrer">View
+                            Source</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="mobile">
+                    <img src="files/photos/tictactoe.png" alt="Tic tac toe game" />
+                    <div>
+                        <h3>Tic Tac Toe Mobile Game</h3>
+                        <p>Flutter-based Tic Tac Toe app with local multiplayer and AI play mode options.</p>
+                        <a href="https://github.com/Pragyanadhikari/Tiktactoe-mobile-game" target="_blank"
+                            rel="noreferrer">View Source</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Built by Pragyan Adhikari</p>
+        <p>Software that solves real user problems.</p>
+    </footer>
+
+    <script src="files/js/site.js"></script>
+</body>
+
+</html>
